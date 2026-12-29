@@ -1090,7 +1090,7 @@ public class PDFView extends RelativeLayout {
         }
     }
 
-    /** Folio Документы: page colours of a reading theme (null restores the night-mode filter or none). */
+    /** Perelisto Документы: page colours of a reading theme (null restores the night-mode filter or none). */
     public void setPageColorFilter(android.graphics.ColorFilter filter) {
         if (filter == null) {
             setNightMode(nightMode);

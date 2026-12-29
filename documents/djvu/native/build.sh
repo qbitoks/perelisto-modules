@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds libfoliodjvu.so (DjVuLibre's libdjvu + folio_djvu.cpp) for arm64-v8a and x86_64 into ../src/main/jniLibs.
+# Builds libperelistodjvu.so (DjVuLibre's libdjvu + perelisto_djvu.cpp) for arm64-v8a and x86_64 into ../src/main/jniLibs.
 # Linux (or Docker), NDK r28c, make:
 #   ANDROID_NDK=/path/to/android-ndk-r28c ./build.sh
 set -euo pipefail
@@ -27,9 +27,9 @@ for abi in arm64-v8a x86_64; do
         --disable-xmltools --without-jpeg --without-tiff -q)
     make -C "$build/libdjvu" -j"$(nproc)" -s
     mkdir -p "$here/../src/main/jniLibs/$abi"
-    "$cc++" -shared -O2 -fPIC -fvisibility=hidden -o "$build/libfoliodjvu.so" "$here/folio_djvu.cpp" \
+    "$cc++" -shared -O2 -fPIC -fvisibility=hidden -o "$build/libperelistodjvu.so" "$here/perelisto_djvu.cpp" \
         -I"$src" -I"$build" "$build/libdjvu/.libs/libdjvulibre.a" -static-libstdc++ -ljnigraphics -llog \
         -Wl,--gc-sections -Wl,-z,max-page-size=16384 -Wl,--exclude-libs,ALL
-    "$tools/llvm-strip" -o "$here/../src/main/jniLibs/$abi/libfoliodjvu.so" "$build/libfoliodjvu.so"
+    "$tools/llvm-strip" -o "$here/../src/main/jniLibs/$abi/libperelistodjvu.so" "$build/libperelistodjvu.so"
 done
 cp "$src/COPYING" "$here/../LICENSE"

@@ -1,4 +1,4 @@
-"""Builds Folio's Silero voice model: Silero v5 CIS base (nostress, MIT) as int8 ONNX.
+"""Builds Perelisto's Silero voice model: Silero v5 CIS base (nostress, MIT) as int8 ONNX.
 
 The TorchScript release does not export to ONNX as is, so this re-implements it in eager PyTorch with
 the original weights (layer code mirrors the TorchScript .code), checks it matches, exports and quantizes.

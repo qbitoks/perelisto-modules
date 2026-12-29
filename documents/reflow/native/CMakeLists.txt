@@ -1,7 +1,7 @@
-# libfolioreflow.so: k2pdfopt's page reflow (KOReader's libk2pdfopt) + Leptonica, no OCR and no image codecs.
+# libperelistoreflow.so: k2pdfopt's page reflow (KOReader's libk2pdfopt) + Leptonica, no OCR and no image codecs.
 # Built by build.sh; K2PDFOPT_DIR and LEPTONICA_DIR point at the fetched sources.
 cmake_minimum_required(VERSION 3.22)
-project(folioreflow C)
+project(perelistoreflow C)
 
 set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
 set(SW_BUILD OFF CACHE BOOL "" FORCE)
@@ -12,8 +12,8 @@ endforeach()
 add_subdirectory(${LEPTONICA_DIR} leptonica EXCLUDE_FROM_ALL)
 
 set(K2 ${K2PDFOPT_DIR})
-add_library(folioreflow SHARED
-    folio_reflow.c
+add_library(perelistoreflow SHARED
+    perelisto_reflow.c
     ${K2}/lib/koptreflow.c
     ${K2}/lib/setting.c
     ${K2}/k2pdfoptlib/bmpregion.c
@@ -49,10 +49,10 @@ add_library(folioreflow SHARED
     ${K2}/willuslib/willusversion.c
     ${K2}/willuslib/wsys.c
 )
-set_target_properties(folioreflow PROPERTIES C_VISIBILITY_PRESET hidden)
-target_compile_definitions(folioreflow PRIVATE BUILDING_LIBK2PDFOPT NO_FILELIST)
-target_compile_options(folioreflow PRIVATE -O2 -w)
-target_include_directories(folioreflow PRIVATE ${K2}/lib ${K2}/k2pdfoptlib ${K2}/willuslib
+set_target_properties(perelistoreflow PROPERTIES C_VISIBILITY_PRESET hidden)
+target_compile_definitions(perelistoreflow PRIVATE BUILDING_LIBK2PDFOPT NO_FILELIST)
+target_compile_options(perelistoreflow PRIVATE -O2 -w)
+target_include_directories(perelistoreflow PRIVATE ${K2}/lib ${K2}/k2pdfoptlib ${K2}/willuslib
     ${LEPTONICA_DIR}/src ${CMAKE_BINARY_DIR}/leptonica/src)
-target_link_libraries(folioreflow PRIVATE leptonica m log)
-target_link_options(folioreflow PRIVATE -Wl,--gc-sections -Wl,-z,max-page-size=16384)
+target_link_libraries(perelistoreflow PRIVATE leptonica m log)
+target_link_options(perelistoreflow PRIVATE -Wl,--gc-sections -Wl,-z,max-page-size=16384)

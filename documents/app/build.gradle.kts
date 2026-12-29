@@ -3,13 +3,13 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
-// Folio Документы: MJ PDF's engine (Pdfium, PDFView, text mode by Mudlej) under a Folio-style Compose UI. GPL-3.0.
+// Perelisto Документы: MJ PDF's engine (Pdfium, PDFView, text mode by Mudlej) under a Perelisto-style Compose UI. GPL-3.0.
 android {
-    namespace = "app.folio.documents"
+    namespace = "app.perelisto.documents"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "app.folio.documents"
+        applicationId = "app.perelisto.documents"
         minSdk = 34
         targetSdk = 37
         versionCode = 3
@@ -18,7 +18,7 @@ android {
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
     }
 
-    // Signed like Folio: Folio installs and opens only modules that carry its own certificate.
+    // Signed like Perelisto: Perelisto installs and opens only modules that carry its own certificate.
     System.getenv("ANDROID_DEBUG_KEYSTORE_PATH")?.let { keyPath ->
         signingConfigs.getByName("debug") {
             storeFile = file(keyPath)

@@ -5,7 +5,7 @@ plugins {
 // k2pdfopt's page reflow (willus.com, KOReader's libk2pdfopt; AGPL-3.0) + Leptonica (BSD-2). The .so files in
 // src/main/jniLibs come from native/build.sh (see documents/README.md).
 android {
-    namespace = "app.folio.documents.reflow"
+    namespace = "app.perelisto.documents.reflow"
     compileSdk = 37
 
     defaultConfig {

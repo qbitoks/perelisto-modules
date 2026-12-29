@@ -26,7 +26,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "folio-modules"
+rootProject.name = "perelisto-modules"
 
 include(":tts-common")
 include(":tts-piper")

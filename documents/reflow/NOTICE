@@ -1,4 +1,4 @@
-libfolioreflow.so contains:
+libperelistoreflow.so contains:
 - k2pdfopt (willuslib, k2pdfoptlib) by willus.com and KOReader's reflow API (libk2pdfopt, lib/koptreflow.c,
   lib/setting.c), https://github.com/koreader/libk2pdfopt commit 64aa9cc. GNU AGPL v3 (LICENSE).
 - Leptonica 1.85.0 by Dan Bloomberg, http://www.leptonica.org, under this license:
@@ -29,4 +29,4 @@ libfolioreflow.so contains:
  -  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  *====================================================================*/
 
-- folio_reflow.c (JNI bridge), Folio Документы. GNU AGPL v3.
+- perelisto_reflow.c (JNI bridge), Perelisto Документы. GNU AGPL v3.

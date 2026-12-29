@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "app.folio.tts.silero"
+    namespace = "app.perelisto.tts.silero"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "app.folio.tts.silero"
+        applicationId = "app.perelisto.tts.silero"
         minSdk = 34
         targetSdk = 37
         versionCode = 1
@@ -17,7 +17,7 @@ android {
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
     }
 
-    // Signed like Folio: Folio installs only engine APKs that carry its own certificate. Tag CI restores the
+    // Signed like Perelisto: Perelisto installs only engine APKs that carry its own certificate. Tag CI restores the
     // shared preview keystore; local builds use this machine's debug key (the same one here).
     System.getenv("ANDROID_DEBUG_KEYSTORE_PATH")?.let { keyPath ->
         signingConfigs.getByName("debug") {

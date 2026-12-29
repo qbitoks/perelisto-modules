@@ -32,7 +32,7 @@
     <string name="spacing">Интервал</string>
     <string name="volume_keys">Листать кнопками громкости</string>
     <string name="open_failed">Не удалось открыть PDF</string>
-    <string name="about">Основано на MJ PDF (Mudlej) и k2pdfopt (willus.com, KOReader). AGPL-3.0, исходный код: github.com/qbitoks/folio-modules</string>
+    <string name="about">Основано на MJ PDF (Mudlej) и k2pdfopt (willus.com, KOReader). AGPL-3.0, исходный код: github.com/qbitoks/perelisto-modules</string>
     <string name="previous_page">Предыдущая страница</string>
     <string name="next_page">Следующая страница</string>
 </resources>

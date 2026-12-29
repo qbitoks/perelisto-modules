@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "app.folio.tts"
+    namespace = "app.perelisto.tts"
     compileSdk = 37
 
     defaultConfig {

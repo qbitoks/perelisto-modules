@@ -5,7 +5,7 @@ plugins {
 // DjVuLibre (GPL-2.0-or-later) through a small JNI bridge. The .so files in src/main/jniLibs come from
 // native/build.sh (see documents/README.md).
 android {
-    namespace = "app.folio.documents.djvu"
+    namespace = "app.perelisto.documents.djvu"
     compileSdk = 37
 
     defaultConfig {

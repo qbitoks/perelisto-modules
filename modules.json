@@ -3,38 +3,38 @@
   "modules": [
     {
       "id": "piper",
-      "package": "app.folio.tts.piper",
-      "title": "Folio Piper",
+      "package": "app.perelisto.tts.piper",
+      "title": "Perelisto Piper",
       "description": "Нейросетевые голоса Piper: русский, украинский, английский, немецкий, французский, испанский, итальянский, польский",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "url": "https://github.com/qbitoks/folio-modules/releases/download/piper-v1.0.0/folio-piper-1.0.0.apk",
-      "sha256": "e8a0525246226c72c6fbf659ac09f9f8609c88fe867a814f16ed7f8b01249220",
-      "bytes": 27374979
+      "versionCode": 0,
+      "versionName": "",
+      "url": "",
+      "sha256": "",
+      "bytes": 0
     },
     {
       "id": "silero",
-      "package": "app.folio.tts.silero",
-      "title": "Folio Silero",
+      "package": "app.perelisto.tts.silero",
+      "title": "Perelisto Silero",
       "description": "29 русских голосов Silero, только русский язык",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "url": "https://github.com/qbitoks/folio-modules/releases/download/silero-v1.0.0/folio-silero-1.0.0.apk",
-      "sha256": "ff071aef96994fd3e8cfaff5b8762eac8f8feb396e7caff238aba8c0e4028b8d",
-      "bytes": 25014569
+      "versionCode": 0,
+      "versionName": "",
+      "url": "",
+      "sha256": "",
+      "bytes": 0
     }
   ],
   "viewers": [
     {
       "id": "documents",
-      "package": "app.folio.documents",
-      "title": "Folio Документы",
+      "package": "app.perelisto.documents",
+      "title": "Perelisto Документы",
       "description": "Читалка PDF и DjVu: «Как книга», «Скан как книга» для сканов и колонок, оглавление, поиск, темы и листание кнопками громкости",
-      "versionCode": 3,
-      "versionName": "1.2.0",
-      "url": "https://github.com/qbitoks/folio-modules/releases/download/documents-v1.2.0/folio-documents-1.2.0.apk",
-      "sha256": "2ba9a2cb154d7ca7ba4e956cd533f0b93713f882846923c18c7fe133f8742441",
-      "bytes": 15898583
+      "versionCode": 0,
+      "versionName": "",
+      "url": "",
+      "sha256": "",
+      "bytes": 0
     }
   ]
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds libfolioreflow.so for arm64-v8a and x86_64 into ../src/main/jniLibs. Linux (or Docker), NDK r28c, CMake, Ninja:
+# Builds libperelistoreflow.so for arm64-v8a and x86_64 into ../src/main/jniLibs. Linux (or Docker), NDK r28c, CMake, Ninja:
 #   ANDROID_NDK=/path/to/android-ndk-r28c ./build.sh
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
@@ -19,8 +19,8 @@ for abi in arm64-v8a x86_64; do
         -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK/build/cmake/android.toolchain.cmake" \
         -DANDROID_ABI="$abi" -DANDROID_PLATFORM=android-34 \
         -DK2PDFOPT_DIR="$work/libk2pdfopt" -DLEPTONICA_DIR="$work/leptonica-$LEPT_VERSION"
-    cmake --build "$work/build-$abi" --target folioreflow
+    cmake --build "$work/build-$abi" --target perelistoreflow
     mkdir -p "$here/../src/main/jniLibs/$abi"
-    "$ANDROID_NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip" -o "$here/../src/main/jniLibs/$abi/libfolioreflow.so" \
-        "$work/build-$abi/libfolioreflow.so"
+    "$ANDROID_NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip" -o "$here/../src/main/jniLibs/$abi/libperelistoreflow.so" \
+        "$work/build-$abi/libperelistoreflow.so"
 done
