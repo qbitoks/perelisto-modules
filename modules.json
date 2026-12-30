@@ -17,11 +17,11 @@
       "package": "app.perelisto.tts.silero",
       "title": "Perelisto Silero",
       "description": "29 русских голосов Silero, только русский язык",
-      "versionCode": 0,
-      "versionName": "",
-      "url": "",
-      "sha256": "",
-      "bytes": 0
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "url": "https://github.com/qbitoks/perelisto-modules/releases/download/silero-v1.1.0/perelisto-silero-1.1.0.apk",
+      "sha256": "02962489317c963d2ed747a5058b4c06ad382e46b49b80d33ae1f4f67bb0d039",
+      "bytes": 25014549
     }
   ],
   "viewers": [
