@@ -30,11 +30,11 @@
       "package": "app.perelisto.documents",
       "title": "Perelisto Документы",
       "description": "Читалка PDF и DjVu: «Как книга», «Скан как книга» для сканов и колонок, оглавление, поиск, темы и листание кнопками громкости",
-      "versionCode": 0,
-      "versionName": "",
-      "url": "",
-      "sha256": "",
-      "bytes": 0
+      "versionCode": 4,
+      "versionName": "1.3.0",
+      "url": "https://github.com/qbitoks/perelisto-modules/releases/download/documents-v1.3.0/perelisto-documents-1.3.0.apk",
+      "sha256": "9bf38079aeb273bfb3f7ac353c0ab17392c0b6055bf04ac41472f4fb64400706",
+      "bytes": 15899027
     }
   ]
 }
