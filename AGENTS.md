@@ -13,7 +13,7 @@ Engine plugins and shared manifests for Perelisto (`qbitoks/perelisto`). Product
 - `catalogs.json` — Perelisto's preset catalogs (`CatalogPresets`); Perelisto keeps a bundled copy as fallback.
 
 ## Rules
-- Engines must be signed with Perelisto's certificate (SHA-256 `b3e3703d…358f`); Perelisto refuses other APKs.
+- Engines must be signed with Perelisto's certificate (SHA-256 `4331fb97926d57ba1894e3e310d923e1f6092c8602398429b0c292f9251fe854`); Perelisto refuses other APKs.
 - Keep `modules.json` and `catalogs.json` backward compatible: add fields, never rename; bump `version` on a breaking change.
 - Voice names are stable API (`piper-<id>`, `silero-ru_<name>`): Perelisto saves them in its prefs.
 - sherpa-onnx `OfflineTts` and ORT sessions are used only from the service's synthesis thread.

@@ -12,8 +12,8 @@ android {
         applicationId = "app.perelisto.documents"
         minSdk = 34
         targetSdk = 37
-        versionCode = 3
-        versionName = "1.2.0"
+        versionCode = 4
+        versionName = "1.3.0"
         // Pdfium per ABI: phones (arm64) and the x86_64 emulator only, like the speech engines.
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
     }

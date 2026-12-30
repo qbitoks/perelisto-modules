@@ -11,8 +11,8 @@ android {
         applicationId = "app.perelisto.tts.piper"
         minSdk = 34
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1.0"
         // sherpa-onnx ships ~25 MB of native code per ABI: phones (arm64) and the x86_64 emulator only.
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
     }
