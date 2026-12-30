@@ -6,11 +6,11 @@
       "package": "app.perelisto.tts.piper",
       "title": "Perelisto Piper",
       "description": "Нейросетевые голоса Piper: русский, украинский, английский, немецкий, французский, испанский, итальянский, польский",
-      "versionCode": 0,
-      "versionName": "",
-      "url": "",
-      "sha256": "",
-      "bytes": 0
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "url": "https://github.com/qbitoks/perelisto-modules/releases/download/piper-v1.1.0/perelisto-piper-1.1.0.apk",
+      "sha256": "f5f67f917059a54b0be5576c2fa46d0b6d942b0b9e5caea2e36097f21001103f",
+      "bytes": 27374939
     },
     {
       "id": "silero",
